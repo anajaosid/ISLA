@@ -9,16 +9,8 @@ Berto's aging motorized banca **“Bituin”**, learn to fish and set traditiona
 **bubo (patibong)** traps on the tidal flats, cook Filipino dishes, sell at the
 palengke, and take care of the marine world of fictional Isla San Isidro.
 
-![Main menu](screenshots/menu.png)
-![Village](screenshots/village.png)
-![Player](screenshots/player.png)
-![Mang Tonyo with rod and catch](screenshots/tonyo.png)
-![Aling Rosa at the palengke](screenshots/npc-rosa.png)
-![Pier at noon](screenshots/pier-noon.png)
-![Dusk pier](screenshots/dusk-pier.png)
-![Holding up a lapu-lapu catch](screenshots/trophy.png)
-![The banca Bituin at the dock, clear shallows](screenshots/boat.png)
-![Mobile](screenshots/mobile-hud.png)
+![Main menu](screenshots/menu.jpg) ![Village](screenshots/village.jpg) ![Player](screenshots/player.jpg) ![Mang Tonyo with rod and catch](screenshots/tonyo.jpg) ![Aling Rosa at the palengke](screenshots/npc-rosa.jpg) ![Pier at noon](screenshots/pier-noon.jpg) ![Dusk pier](screenshots/dusk-pier.jpg) ![Holding up a lapu-lapu catch](screenshots/trophy.jpg) ![The banca Bituin at the dock, clear shallows](screenshots/boat.jpg) ![Mobile](screenshots/mobile-hud.jpg)
+
 
 ---
 
