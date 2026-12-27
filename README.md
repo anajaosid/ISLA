@@ -9,7 +9,22 @@ Berto's aging motorized banca **“Bituin”**, learn to fish and set traditiona
 **bubo (patibong)** traps on the tidal flats, cook Filipino dishes, sell at the
 palengke, and take care of the marine world of fictional Isla San Isidro.
 
-![Main menu](screenshots/menu.jpg) ![Village](screenshots/village.jpg) ![Player](screenshots/player.jpg) ![Mang Tonyo with rod and catch](screenshots/tonyo.jpg) ![Aling Rosa at the palengke](screenshots/npc-rosa.jpg) ![Pier at noon](screenshots/pier-noon.jpg) ![Dusk pier](screenshots/dusk-pier.jpg) ![Holding up a lapu-lapu catch](screenshots/trophy.jpg) ![The banca Bituin at the dock, clear shallows](screenshots/boat.jpg) ![Mobile](screenshots/mobile-hud.jpg)
+![Main menu](screenshots/menu.jpg)
+![Intro story](screenshots/intro-story.jpg)
+![Player in the village](screenshots/player-village.jpg)
+![Village dog](screenshots/village-dog.jpg)
+![Plaza at dusk](screenshots/plaza-dusk.jpg)
+![Gift panel](screenshots/gift-panel.jpg)
+![Isla Verde terraces](screenshots/isla-verde-terraces.jpg)
+![Verde at dusk](screenshots/verde-dusk.jpg)
+![River](screenshots/river.jpg)
+![Pier at dawn](screenshots/dawn-pier.jpg)
+![Bituin stern](screenshots/bituin-stern.jpg)
+![Underway](screenshots/underway.jpg)
+![Sunset sail](screenshots/sunset-sail.jpg)
+![Squid lamp](screenshots/squid-lamp.jpg)
+![Photo mode](screenshots/photo-mode.jpg)
+
 
 
 ---
