@@ -1,0 +1,831 @@
+[
+  {
+    "id": "bangus",
+    "fil": "Bangus",
+    "en": "Milkfish",
+    "sci": "Chanos chanos",
+    "type": "catchable",
+    "habitats": [
+      "shore",
+      "open",
+      "reef"
+    ],
+    "depthMin": 0.5,
+    "depthMax": 12,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "trolling",
+      "spear",
+      "net"
+    ],
+    "basePrice": 150,
+    "sizeMinKg": 0.3,
+    "sizeMaxKg": 1.6,
+    "rarity": 3,
+    "color": "#9fb6bd",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Pambansang isda. Madalas sa mababaw na tubig at malapit sa bakawan.",
+    "noteEn": "The national fish. Common in shallow water and near mangroves."
+  },
+  {
+    "id": "galunggong",
+    "fil": "Galunggong",
+    "en": "Round scad",
+    "sci": "Decapterus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "open",
+      "reef",
+      "shore"
+    ],
+    "depthMin": 1,
+    "depthMax": 25,
+    "times": [
+      "morning",
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "trolling",
+      "spear",
+      "net",
+      "jig"
+    ],
+    "basePrice": 110,
+    "sizeMinKg": 0.08,
+    "sizeMaxKg": 0.5,
+    "rarity": 5,
+    "color": "#7d9db0",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Ang pangalang 'galunggong' ay sumasakop sa ilang species ng Decapterus. Hindi ito iisang species lamang.",
+    "noteEn": "The name 'galunggong' covers several Decapterus species, not just one."
+  },
+  {
+    "id": "tamban",
+    "fil": "Tamban",
+    "en": "Sardine",
+    "sci": "Sardinella spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "shore",
+      "open"
+    ],
+    "depthMin": 0.5,
+    "depthMax": 15,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "net"
+    ],
+    "basePrice": 85,
+    "sizeMinKg": 0.05,
+    "sizeMaxKg": 0.25,
+    "rarity": 5,
+    "color": "#aebfc2",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Maliit at maraming dumadalaw sa baybayin. Ang 'tamban' ay pangkalahatang tawag sa maliliit na sardinas.",
+    "noteEn": "Small schooling fish near shore. 'Tamban' is a general name for small sardines."
+  },
+  {
+    "id": "dilis",
+    "fil": "Dilis",
+    "en": "Anchovy",
+    "sci": "Stolephorus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "shore",
+      "mudflat"
+    ],
+    "depthMin": 0.3,
+    "depthMax": 8,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "net"
+    ],
+    "basePrice": 70,
+    "sizeMinKg": 0.02,
+    "sizeMaxKg": 0.12,
+    "rarity": 5,
+    "color": "#c2cdd0",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Maliit na isdang pang-ulam at pangpain. Maraming species ang sumasakop sa tawag na ito.",
+    "noteEn": "Tiny fish for food and bait. This name covers many species."
+  },
+  {
+    "id": "bisugo",
+    "fil": "Bisugo",
+    "en": "Threadfin bream",
+    "sci": "Nemipterus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "reef",
+      "open",
+      "mudflat"
+    ],
+    "depthMin": 2,
+    "depthMax": 20,
+    "times": [
+      "morning",
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear",
+      "net"
+    ],
+    "basePrice": 180,
+    "sizeMinKg": 0.15,
+    "sizeMaxKg": 0.8,
+    "rarity": 4,
+    "color": "#d99a8a",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Pulahan ang kulay at mahilig sa mabuhangin na sahig ng dagat.",
+    "noteEn": "Pinkish fish that likes sandy seabeds."
+  },
+  {
+    "id": "alumahan",
+    "fil": "Alumahan",
+    "en": "Indian mackerel",
+    "sci": "Rastrelliger kanagurta",
+    "type": "catchable",
+    "habitats": [
+      "open",
+      "reef"
+    ],
+    "depthMin": 3,
+    "depthMax": 30,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "rod",
+      "trolling"
+    ],
+    "basePrice": 140,
+    "sizeMinKg": 0.2,
+    "sizeMaxKg": 0.7,
+    "rarity": 4,
+    "color": "#8fa8b5",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Mahusay na hulihin gamit ang pang-akit habang umaandar ang bangka.",
+    "noteEn": "Good to catch with a lure while the boat is moving."
+  },
+  {
+    "id": "sapsap",
+    "fil": "Sapsap",
+    "en": "Ponyfish",
+    "sci": "Leiognathus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "mudflat",
+      "shore",
+      "reef"
+    ],
+    "depthMin": 0.5,
+    "depthMax": 12,
+    "times": [
+      "morning",
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear",
+      "net"
+    ],
+    "basePrice": 95,
+    "sizeMinKg": 0.05,
+    "sizeMaxKg": 0.3,
+    "rarity": 5,
+    "color": "#b8bfae",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Karaniwan sa putikan at mababaw na tubig.",
+    "noteEn": "Common in muddy, shallow water."
+  },
+  {
+    "id": "dalagang-bukid",
+    "fil": "Dalagang-bukid",
+    "en": "Fusilier",
+    "sci": "Pterocaesio chrysozona",
+    "sciNote": "example",
+    "type": "catchable",
+    "habitats": [
+      "reef"
+    ],
+    "depthMin": 1,
+    "depthMax": 15,
+    "times": [
+      "morning",
+      "day"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear"
+    ],
+    "basePrice": 130,
+    "sizeMinKg": 0.1,
+    "sizeMaxKg": 0.45,
+    "rarity": 4,
+    "color": "#d9b166",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Dumadalaw sa bahura tuwing umaga. Ang pangalan ay ginagamit din sa iba pang fusilier.",
+    "noteEn": "Visits reefs in the morning. The name is also used for other fusiliers."
+  },
+  {
+    "id": "maya-maya",
+    "fil": "Maya-maya",
+    "en": "Snapper",
+    "sci": "Lutjanus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "reef",
+      "open"
+    ],
+    "depthMin": 3,
+    "depthMax": 25,
+    "times": [
+      "morning",
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear"
+    ],
+    "basePrice": 320,
+    "sizeMinKg": 0.3,
+    "sizeMaxKg": 2.5,
+    "rarity": 2,
+    "color": "#c26d5c",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Ang 'maya-maya' ay tawag sa maraming snapper. Mag-ingat: iilang snapper ang nauugnay sa ciguatera sa ilang rehiyon — huwag kainin ang hindi sigurado ang pinanggalingan.",
+    "noteEn": "'Maya-maya' covers many snappers. Caution: some snappers are linked to ciguatera in some regions — never eat fish of uncertain origin."
+  },
+  {
+    "id": "lapu-lapu",
+    "fil": "Lapu-lapu",
+    "en": "Grouper",
+    "sci": "Epinephelus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "reef"
+    ],
+    "depthMin": 2,
+    "depthMax": 20,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear"
+    ],
+    "basePrice": 380,
+    "sizeMinKg": 0.4,
+    "sizeMaxKg": 3.5,
+    "rarity": 2,
+    "color": "#8a7a5c",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Tagu sa bahura. 'Lapu-lapu' ang pangkalahatang tawag sa groupers.",
+    "noteEn": "Hides around reefs. 'Lapu-lapu' is the general name for groupers."
+  },
+  {
+    "id": "talakitok",
+    "fil": "Talakitok",
+    "en": "Giant trevally",
+    "sci": "Caranx ignobilis",
+    "type": "catchable",
+    "habitats": [
+      "reef",
+      "open"
+    ],
+    "depthMin": 2,
+    "depthMax": 30,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "rod",
+      "trolling",
+      "spear"
+    ],
+    "basePrice": 300,
+    "sizeMinKg": 0.5,
+    "sizeMaxKg": 4.5,
+    "rarity": 2,
+    "color": "#77828a",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Malakas at mabilis. Mahusay ang rod sa malalim na tubig.",
+    "noteEn": "Strong and fast. A rod works well in deeper water."
+  },
+  {
+    "id": "tulingan",
+    "fil": "Tulingan",
+    "en": "Bullet tuna",
+    "sci": "Auxis thazard",
+    "sciNote": "example",
+    "type": "catchable",
+    "habitats": [
+      "open"
+    ],
+    "depthMin": 6,
+    "depthMax": 40,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "rod",
+      "trolling"
+    ],
+    "basePrice": 210,
+    "sizeMinKg": 0.4,
+    "sizeMaxKg": 1.8,
+    "rarity": 3,
+    "color": "#5f7f96",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Ang 'tulingan' ay lokal na tawag na maaaring sumakop sa Auxis at kaugnay na tuna. Beripikahin ang lokal na gamit.",
+    "noteEn": "'Tulingan' may cover Auxis and related tunas locally. Verify local usage."
+  },
+  {
+    "id": "tambakol",
+    "fil": "Tambakol",
+    "en": "Yellowfin tuna",
+    "sci": "Thunnus albacares",
+    "sciNote": "unverified-local",
+    "type": "catchable",
+    "habitats": [
+      "open"
+    ],
+    "depthMin": 10,
+    "depthMax": 60,
+    "times": [
+      "morning",
+      "day"
+    ],
+    "methods": [
+      "rod",
+      "trolling"
+    ],
+    "basePrice": 520,
+    "sizeMinKg": 1,
+    "sizeMaxKg": 8,
+    "rarity": 1,
+    "color": "#4f7189",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Bihira at malaki. Paalala: ang lokal na pagtukoy sa 'tambakol' ay kailangang beripikahin sa mga mangingisda ng rehiyon.",
+    "noteEn": "Rare and large. Note: the local use of 'tambakol' still needs verification with regional fishers."
+  },
+  {
+    "id": "alimango",
+    "fil": "Alimango",
+    "en": "Mud crab",
+    "sci": "Scylla serrata",
+    "type": "catchable",
+    "habitats": [
+      "mudflat",
+      "mangrove"
+    ],
+    "depthMin": 0,
+    "depthMax": 2,
+    "times": [
+      "morning",
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "trap",
+      "spear"
+    ],
+    "basePrice": 450,
+    "sizeMinKg": 0.2,
+    "sizeMaxKg": 0.9,
+    "rarity": 3,
+    "color": "#6d7a52",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Bituin ng patibong sa putikan. Maingat na hawakan ang talim ng sipit.",
+    "noteEn": "Star of the mudflat trap. Handle claws carefully."
+  },
+  {
+    "id": "pusit",
+    "fil": "Pusit",
+    "en": "Squid",
+    "sci": "Teuthida",
+    "sciNote": "group",
+    "type": "catchable",
+    "habitats": [
+      "reef",
+      "open",
+      "mudflat"
+    ],
+    "depthMin": 1,
+    "depthMax": 15,
+    "times": [
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "rod",
+      "trap",
+      "jig"
+    ],
+    "basePrice": 260,
+    "sizeMinKg": 0.1,
+    "sizeMaxKg": 0.8,
+    "rarity": 3,
+    "color": "#c9a3a8",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Aktibo sa gabi. Lumalapit sa liwanag tuwing dapit-hapon.",
+    "noteEn": "Active at night. Drawn to light near dusk."
+  },
+  {
+    "id": "pawikan",
+    "fil": "Pawikan",
+    "en": "Sea turtle",
+    "sci": "Cheloniidae (family)",
+    "sciNote": "family",
+    "type": "observation",
+    "habitats": [
+      "open",
+      "shore",
+      "reef"
+    ],
+    "depthMin": 0,
+    "depthMax": 30,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [],
+    "basePrice": 0,
+    "sizeMinKg": 40,
+    "sizeMaxKg": 120,
+    "rarity": 2,
+    "color": "#7a8a5f",
+    "protected": true,
+    "danger": null,
+    "noteFil": "Protektadong species. Obserbahan mula sa malayo at huwag abalahin o hulihin.",
+    "noteEn": "A protected species. Observe from a distance; never disturb or catch."
+  },
+  {
+    "id": "duyong",
+    "fil": "Duyong",
+    "en": "Dugong",
+    "sci": "Dugong dugon",
+    "type": "observation",
+    "habitats": [
+      "reef",
+      "mudflat"
+    ],
+    "depthMin": 1,
+    "depthMax": 10,
+    "times": [
+      "morning",
+      "day"
+    ],
+    "methods": [],
+    "basePrice": 0,
+    "sizeMinKg": 250,
+    "sizeMaxKg": 420,
+    "rarity": 1,
+    "color": "#8a9290",
+    "protected": true,
+    "danger": null,
+    "noteFil": "Protektado at bihira. Kumakain ng seagrass. Manatiling malayo.",
+    "noteEn": "Protected and rare. Feeds on seagrass. Keep your distance."
+  },
+  {
+    "id": "dolpin",
+    "fil": "Dolpin",
+    "en": "Dolphin (spinner)",
+    "sci": "Stenella longirostris",
+    "sciNote": "example",
+    "type": "observation",
+    "habitats": [
+      "open"
+    ],
+    "depthMin": 1,
+    "depthMax": 40,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [],
+    "basePrice": 0,
+    "sizeMinKg": 50,
+    "sizeMaxKg": 90,
+    "rarity": 3,
+    "color": "#9aa5a8",
+    "protected": true,
+    "danger": null,
+    "noteFil": "Protektado. Ang tumpak na species ay hindi tiyak mula sa malayo.",
+    "noteEn": "Protected. Exact species ID from a distance is uncertain."
+  },
+  {
+    "id": "stonefish",
+    "fil": "Stonefish (batong-isda)",
+    "en": "Stonefish",
+    "sci": "Synanceia spp.",
+    "sciNote": "covers",
+    "type": "dangerous",
+    "habitats": [
+      "mudflat",
+      "reef"
+    ],
+    "depthMin": 0,
+    "depthMax": 5,
+    "times": [
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [],
+    "basePrice": 0,
+    "sizeMinKg": 0.2,
+    "sizeMaxKg": 0.8,
+    "rarity": 2,
+    "color": "#7d7466",
+    "protected": false,
+    "danger": "venomous",
+    "noteFil": "MAKAMANDAG (venomous): nagtataglay ng lason sa tinik. Huwag hawakan. Obserbahan mula sa malayo at iwasan ang tapakan sa putikan.",
+    "noteEn": "VENOMOUS: carries toxin in its spines. Never handle. Observe from a distance and watch your footing on the mudflat."
+  },
+  {
+    "id": "lionfish",
+    "fil": "Lionfish",
+    "en": "Lionfish",
+    "sci": "Pterois spp.",
+    "sciNote": "covers",
+    "type": "dangerous",
+    "habitats": [
+      "reef"
+    ],
+    "depthMin": 1,
+    "depthMax": 20,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "rod"
+    ],
+    "basePrice": 0,
+    "sizeMinKg": 0.2,
+    "sizeMaxKg": 1.2,
+    "rarity": 2,
+    "color": "#b5533c",
+    "protected": false,
+    "danger": "venomous",
+    "noteFil": "MAKAMANDAG (venomous): ang tinik ay may lason. Sa laro, palabasin ito nang ligtas at huwag ibenta o lutuin.",
+    "noteEn": "VENOMOUS: spines carry toxin. In-game, release it safely; never sell or cook it."
+  },
+  {
+    "id": "puffer",
+    "fil": "Buntala (pufferfish)",
+    "en": "Pufferfish",
+    "sci": "Tetraodontidae (family)",
+    "sciNote": "family",
+    "type": "dangerous",
+    "habitats": [
+      "reef",
+      "mudflat"
+    ],
+    "depthMin": 0.5,
+    "depthMax": 10,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline"
+    ],
+    "basePrice": 0,
+    "sizeMinKg": 0.1,
+    "sizeMaxKg": 1,
+    "rarity": 3,
+    "color": "#a9a06b",
+    "protected": false,
+    "danger": "poisonous",
+    "noteFil": "MAKALASON (poisonous/toxic): ang laman ay maaaring maglaman ng toxin. Ang pagluto ay HINDI ginagarantiyang ligtas. Huwag kainin.",
+    "noteEn": "POISONOUS/TOXIC: flesh may contain toxins. Cooking does NOT guarantee safety. Never eat."
+  },
+  {
+    "id": "dikya",
+    "fil": "Dikya",
+    "en": "Jellyfish",
+    "sci": "Scyphozoa (group)",
+    "sciNote": "group",
+    "type": "dangerous",
+    "habitats": [
+      "open",
+      "shore"
+    ],
+    "depthMin": 0,
+    "depthMax": 20,
+    "times": [
+      "day",
+      "evening",
+      "night"
+    ],
+    "methods": [],
+    "basePrice": 0,
+    "sizeMinKg": 0.5,
+    "sizeMaxKg": 5,
+    "rarity": 4,
+    "color": "#c9b8c9",
+    "protected": false,
+    "danger": "venomous",
+    "noteFil": "MAKAMANDAG: maaaring mangagat. Lumayo at huwag hawakan.",
+    "noteEn": "VENOMOUS: may sting. Keep away and never touch."
+  },
+  {
+    "id": "dangit",
+    "fil": "Dangit",
+    "en": "Rabbitfish",
+    "sci": "Siganus spp.",
+    "sciNote": "covers",
+    "type": "catchable",
+    "habitats": [
+      "reef",
+      "shore",
+      "mudflat"
+    ],
+    "depthMin": 0.5,
+    "depthMax": 12,
+    "times": [
+      "morning",
+      "day",
+      "evening"
+    ],
+    "methods": [
+      "handline",
+      "rod",
+      "spear",
+      "net"
+    ],
+    "basePrice": 160,
+    "sizeMinKg": 0.15,
+    "sizeMaxKg": 0.9,
+    "rarity": 4,
+    "color": "#b3a05e",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Masarap ihaw, pero mag-ingat sa matalim na tinik.",
+    "noteEn": "Tasty grilled, but mind the venomous spines."
+  },
+  {
+    "id": "kitang",
+    "fil": "Kitang",
+    "en": "Spotted scat",
+    "sci": "Scatophagus argus",
+    "type": "catchable",
+    "habitats": [
+      "mudflat",
+      "mangrove",
+      "shore"
+    ],
+    "depthMin": 0.3,
+    "depthMax": 8,
+    "times": [
+      "morning",
+      "day"
+    ],
+    "methods": [
+      "handline",
+      "spear",
+      "net"
+    ],
+    "basePrice": 120,
+    "sizeMinKg": 0.1,
+    "sizeMaxKg": 0.5,
+    "rarity": 4,
+    "color": "#c2b06a",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Madalas sa bakawan at putikan. Matapang kumagat sa pain.",
+    "noteEn": "Common around mangroves and mudflats. Bites bait eagerly."
+  },
+  {
+    "id": "apahap",
+    "fil": "Apahap",
+    "en": "Barramundi",
+    "sci": "Lates calcarifer",
+    "type": "catchable",
+    "habitats": [
+      "open",
+      "reef"
+    ],
+    "depthMin": 1,
+    "depthMax": 20,
+    "times": [
+      "morning",
+      "evening",
+      "night"
+    ],
+    "methods": [
+      "rod",
+      "trolling",
+      "spear"
+    ],
+    "basePrice": 420,
+    "sizeMinKg": 0.8,
+    "sizeMaxKg": 6,
+    "rarity": 2,
+    "color": "#7d9c94",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Mangingisda ng ilog at dagat. Malakas at matakaw.",
+    "noteEn": "River-and-sea predator. Strong and greedy."
+  },
+  {
+    "id": "malasugi",
+    "fil": "Malasugi",
+    "en": "Blue marlin",
+    "sci": "Makaira mazara",
+    "type": "catchable",
+    "habitats": [
+      "open"
+    ],
+    "depthMin": 15,
+    "depthMax": 80,
+    "times": [
+      "day",
+      "morning"
+    ],
+    "methods": [
+      "trolling",
+      "rod"
+    ],
+    "basePrice": 1900,
+    "sizeMinKg": 8,
+    "sizeMaxKg": 60,
+    "rarity": 1,
+    "color": "#4a6fa8",
+    "protected": false,
+    "danger": null,
+    "noteFil": "Halimaw ng malalim na dagat. Kapag nakahuli ka nito, ikuwento mo agad kay Tonyo.",
+    "noteEn": "Monster of the deep. If you land one, tell Tonyo at once."
+  }
+]

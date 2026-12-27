@@ -1,0 +1,8 @@
+[
+  {"id":"san_isidro","fil":"Isla San Isidro","en":"San Isidro Island","x":0,"z":0,"radius":78,"descFil":"Simulang barangay: pantalan, palengke, carinderia, at bahay ni Lolo.","descEn":"Starting village: dock, market, carinderia, and grandfather's house."},
+  {"id":"mudflat","fil":"Tidal Flat ng Kanluran","en":"Western Tidal Flat","x":-74,"z":26,"radius":34,"descFil":"Putikan na lumalabas tuwing low tide. Dito inilalagay ang bubo.","descEn":"Mudflat exposed at low tide. Set bubu traps here."},
+  {"id":"reef","fil":"Bahura ng Timog-Silangan","en":"Southeast Reef","x":88,"z":88,"radius":30,"descFil":"Seagrass at korales. Maraming lapu-lapu at dalagang-bukid.","descEn":"Seagrass and coral. Plenty of grouper and fusilier."},
+  {"id":"bato","fil":"Isla Bato (maliit)","en":"Rocky Islet","x":150,"z":-122,"radius":24,"descFil":"Mabatong islet na may tide pool. May itinago si Lolo rito.","descEn":"Rocky islet with tide pools. Grandfather hid something here."},
+  {"id":"verde_far","fil":"Isla Verde (tanaw)","en":"Isla Verde (distant)","x":150,"z":95,"radius":30,"descFil":"Malayong isla sa silangan. Tanaw lamang sa unang bersyon.","descEn":"Distant eastern island. Visible only in this version."},
+  {"id":"puerto_far","fil":"Puerto Maharlika (tanaw)","en":"Puerto Maharlika (distant)","x":-155,"z":-135,"radius":36,"descFil":"Abalang pantalan sa hilagang-kanluran. Tanaw lamang sa unang bersyon.","descEn":"Busy port to the northwest. Visible only in this version."}
+]
